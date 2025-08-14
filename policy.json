@@ -1,0 +1,18 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "Service": "serverlessrepo.amazonaws.com"
+            },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::sar-demo-app-bucket-pet-1709/*",
+            "Condition": {
+                "StringEquals": {
+                    "aws:SourceAccount": "296062554188"
+                }
+            }
+        }
+    ]
+}
